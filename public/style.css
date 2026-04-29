@@ -1,0 +1,188 @@
+/* 🌈 Google Font */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  cursor: cell;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  min-height: 100vh;
+  padding: 30px;
+  color: #fff;
+}
+
+/* 🔥 Heading */
+h1 {
+  border: 3px solid;
+  border-radius: 30px;
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 2.2rem;
+  letter-spacing: 1px;
+  color: rgb(254, 135, 135);
+  /* animation: fadeDown 2s ease-in; */
+}
+.hd:hover {
+  background-color: #0d6780;
+  /* animation:  normal 8s ease-in-out; */
+}
+/* 💬 Chat Card */
+.chat {
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(10px);
+  border-radius: 18px;
+  padding: 20px;
+  display: inline-table;
+  margin-bottom: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+  animation: slideUp 0.8s ease;
+  transition:
+    transform 1s ease,
+    box-shadow 0.3s ease;
+}
+
+.chat:hover {
+  transform: translateY(-80px) scale(1.1);
+  color: rgb(255, 98, 26);
+  box-shadow: 0 18px 40px rgba(255, 157, 59, 0.567);
+}
+
+/* 🟢 From & To */
+.chat p {
+  font-size: 14px;
+  margin: 6px 0;
+}
+
+.chat p strong {
+  color: #07d54b;
+}
+
+/* 📨 Message Bubble */
+.mesg {
+  background: linear-gradient(135deg, #46bcdd, #0072ff);
+  padding: 14px 18px;
+  border-radius: 15px;
+  margin: 12px 0;
+  color: #fff;
+  font-size: 15px;
+  line-height: 1.5;
+  position: relative;
+  animation: popIn 0.6s ease;
+}
+
+/* Bubble tail */
+.mesg::after {
+  content: "";
+  position: absolute;
+  left: 20px;
+  bottom: -10px;
+  border-width: 10px 10px 0;
+  border-style: solid;
+  border-color: #b2cceb transparent transparent;
+}
+
+/* ⏰ Time */
+.time {
+  text-align: right;
+  font-size: 12px;
+  opacity: 0.8;
+  margin-top: 6px;
+}
+
+/* ✨ Animations */
+@keyframes fadeDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes popIn {
+  from {
+    transform: scale(0.9);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* 📱 Responsive */
+@media (max-width: 600px) {
+  body {
+    padding: 15px;
+  }
+
+  h1 {
+    font-size: 1.6rem;
+  }
+
+  .chat {
+    padding: 15px;
+  }
+}
+
+.BTN {
+  /* margin: 20px; */
+  padding: 20px;
+  border-radius: 40px;
+  background-color: brown;
+  color: rgb(255, 255, 255);
+  font-weight: bolder;
+}
+
+.BTN:hover {
+  transform: translateY(-6px) scale(1.5);
+  color: rgb(248, 218, 23);
+  box-shadow: 0 18px 40px #ebff0b;
+  font-weight: bolder;
+  border-radius: 50%;
+  border: 10px;
+  transition: 1.1s ease;
+}
+
+.BNT {
+  margin: 10px;
+  padding: 10px;
+  font-family: cursive;
+  font-weight: bold;
+  background-color: #f7a29a;
+  border-radius: 90px;
+  border: 2px solid rgb(13, 209, 244);
+  color: #ff2b00;
+  cursor: pointer;
+}
+
+.bbtt {
+  /* width: 100%;
+   */
+  padding: 12px;
+  background: #fe0307;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: 700;
+  transition: 0.3s;
+}

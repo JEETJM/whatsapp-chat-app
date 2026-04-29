@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Edit Your Chats</title>
+    <link rel="stylesheet" href="/style2.css" />
+    <link rel="icon"
+        href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0gMd0G2lKG__iCR4pR3r1at0w5CNNTP1aMQ&s">
+
+</head>
+
+<body>
+    <b>
+
+        <div class="edit-wrapper">
+            <div class="edit-card">
+
+                <h3>Edit Chat</h3>
+
+                <p class="chat-info">
+                    <strong>ID:</strong>
+                    <b>
+                        <%= chat._id %>
+                    </b>
+                </p>
+
+                <p class="chat-info">
+                    <span>From:</span>
+
+                    <b>
+                        <%= chat.from %>
+                    </b>
+                    <span class="arrow">→</span>
+                    <span>To:</span>
+                    <b>
+                        <%= chat.to %>
+                    </b>
+                    <b>
+                        <%= chat.to %>
+                    </b>
+                </p>
+
+                <form method="POST" action="/chats/<%= chat._id %>?_method=PUT">
+                    <label>Edit Message</label>
+                    <textarea name="msg" rows="5"><%= chat.msg %></textarea>
+                    <button type="submit">Save Changes</button>
+                </form>
+                
+
+
+            </div>
+            
+        </div>
+    </b>
+
+</body>
+
+</html>

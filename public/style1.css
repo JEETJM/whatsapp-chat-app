@@ -1,0 +1,111 @@
+/* ================= RESET ================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* ================= BODY ================= */
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+}
+
+/* ================= CARD ================= */
+form {
+  width: 380px;
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(12px);
+  padding: 30px;
+  border-radius: 18px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+  animation: slideUp 0.8s ease;
+}
+
+/* ================= TITLE ================= */
+h3 {
+  position: absolute;
+  top: 60px;
+  font-size: 28px;
+  letter-spacing: 1px;
+  text-shadow: 0 0 15px rgba(0, 255, 255, 0.6);
+}
+
+/* ================= INPUTS ================= */
+input,
+textarea {
+  width: 100%;
+  background: rgba(255, 255, 255, 0.15);
+  border: none;
+  outline: none;
+  padding: 12px 15px;
+  border-radius: 10px;
+  color: #e5eb1e;
+  font-size: 15px;
+  transition: 0.3s ease;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #d0fefe;
+}
+
+input:focus,
+textarea:focus {
+  background: rgba(0, 255, 255, 0.18);
+  box-shadow: 0 0 10px rgba(0, 255, 255, 0.6);
+}
+
+/* ================= BUTTON ================= */
+.BTN {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #00f260, #0575e6);
+  color: #fff;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.BTN:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(0, 255, 255, 0.6);
+}
+
+/* ================= ANIMATION ================= */
+@keyframes slideUp {
+  from {
+    transform: translateY(60px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
